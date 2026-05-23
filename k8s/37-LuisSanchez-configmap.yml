@@ -1,0 +1,16 @@
+# CONFIGMAP
+# almacena configuraciones no sensibles en pares clave-valor,
+# solo que a diferencia de un secret este está en texto plano.
+# se usa en variables de entorno, command line, etc
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: luissanchez-api-config
+  namespace: luissanchez-api-ns
+  labels:
+    app: luissanchez-api
+data:
+  APP_ENV: "produccion"
+  APP_PORT: "8085"
+  APP_VERSION: "1.0.0"
